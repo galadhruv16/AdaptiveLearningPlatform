@@ -1,0 +1,51 @@
+# Node
+node_modules/
+.npm/
+.next/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+pytest-cache-files-*/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Runtime data
+storage/
+apps/api/storage/
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.run-logs/
+
+# IDE
+.vscode/settings.json
+
+# Misc
+filestructure.md
+LLD.md
+modeldrift.md
+modeldrift.MD
+prd.md
