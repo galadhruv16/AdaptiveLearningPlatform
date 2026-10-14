@@ -1,4 +1,4 @@
-# Adaptive Learning Platform
+# Question Generation using NLP
 
 A full-stack learning tool that turns study notes and PDFs into grounded subjective questions. The platform lets users upload documents, extracts readable text, builds retrieval context, generates questions with an LLM, validates them against the source material, and stores the resulting question history.
 
